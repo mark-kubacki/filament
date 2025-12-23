@@ -1,0 +1,88 @@
+{
+    "additional_cooling_fan_speed": [
+        "20"
+    ],
+    "default_filament_colour": [
+        "#2D2D2D"
+    ],
+    "eng_plate_temp": [
+        "75"
+    ],
+    "eng_plate_temp_initial_layer": [
+        "80"
+    ],
+    "fan_max_speed": [
+        "60"
+    ],
+    "fan_min_speed": [
+        "30"
+    ],
+    "filament_cost": [
+        "11.39"
+    ],
+    "filament_density": [
+        "1.28"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "1.06725"
+    ],
+    "pressure_advance": [
+        "0.036"
+    ],
+    "filament_shrink": [
+        "99.7375%"
+    ],
+    "filament_max_volumetric_speed": [
+        "16"
+    ],
+    "filament_retraction_speed": [
+        "10"
+    ],
+    "filament_z_hop_types": [
+        "Normal Lift"
+    ],
+    "from": "User",
+    "filament_settings_id": ["eSUN PET @0.4"],
+    "inherits": "Generic PETG @BBL H2C 0.4 nozzle",
+    "name": "eSUN PET @BBL H2C",
+    "hot_plate_temp": [
+        "75"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "80"
+    ],
+    "nozzle_temperature": [
+        "273"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "273"
+    ],
+    "nozzle_temperature_range_high": [
+        "280"
+    ],
+    "nozzle_temperature_range_low": [
+        "250"
+    ],
+    "slow_down_layer_time": [
+        "10"
+    ],
+    "supertack_plate_temp": [
+        "0"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "0"
+    ],
+    "temperature_vitrification": [
+        "75"
+    ],
+    "textured_plate_temp": [
+        "73"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "80"
+    ],
+    "version": "2.4.0.8"
+}
